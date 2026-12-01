@@ -1,1 +1,1 @@
-const config = {};
+const config = {name:"jjjooo"};
