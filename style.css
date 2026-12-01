@@ -1,3 +1,101 @@
 body {
+  margin: 0;
+  font: 16px/1.45 ui-sans-serif, system-ui, sans-serif;
+  background: #f4f1ea;
+  color: #1c1915;
+}
 
+.wrap {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a {
+  margin-left: 0.75rem;
+  color: #5c5348;
+}
+
+nav a.on {
+  color: inherit;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.muted, .status {
+  color: #5c5348;
+}
+
+.status.bad {
+  color: #8f2d2d;
+}
+
+.row, .stack {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.stack {
+  flex-direction: column;
+}
+
+input, textarea, button {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #c9c1b4;
+  border-radius: 4px;
+  background: white;
+}
+
+.row input {
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+}
+
+.note {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #ddd6ca;
+}
+
+.note p {
+  margin: 0;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #fff;
+  border: 1px solid #ddd6ca;
+  padding: 0.75rem;
+  min-height: 2rem;
 }
